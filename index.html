@@ -1,0 +1,239 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SERIES II — The Scattered Field · the deck</title>
+<style>
+  :root{
+    --bg:#05060d;--ink:#e8e6f0;--dim:#9890b0;--faint:#544c6a;
+    --eris:#d8d0e8;--eris2:#8a7ab0;--gold:#e0c860;--ice:#b8e0f0;
+    --lit:#5ad0a0;--amb:#e0a020;--blue:#6a8ac6;--red:#c0605a;
+    --mono:ui-monospace,"DejaVu Sans Mono",Menlo,Consolas,monospace;
+    --serif:"Iowan Old Style",Palatino,Georgia,serif;--line:#221c3a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:radial-gradient(ellipse at 50% -8%,#100c22,#05060d 62%);color:var(--ink);font-family:var(--mono);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px 72px}
+  .topband{height:5px;background:linear-gradient(90deg,#3a3450,var(--eris2),var(--eris),var(--gold),var(--eris2));border-radius:0 0 2px 2px}
+  .moniker{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;padding:14px 2px 0;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint)}
+  header{text-align:center;padding:8px 0 4px}
+  .glyphline{font-size:22px;color:var(--eris2);letter-spacing:.24em;text-shadow:0 0 24px rgba(138,122,176,.4)}
+  h1{font-size:clamp(38px,9vw,72px);font-weight:700;color:var(--eris);margin:2px 0 0;letter-spacing:.18em;text-shadow:0 0 36px rgba(184,176,216,.4)}
+  .sub{font-size:14px;letter-spacing:.4em;text-transform:uppercase;color:var(--dim);margin-top:6px}
+  .spoken{font-size:12px;color:var(--faint);font-style:italic;margin-top:6px}
+  .thesis{max-width:700px;margin:18px auto 0;text-align:center;font-size:13.5px;line-height:1.8;color:var(--ink);font-style:italic}
+  .attr{text-align:center;font-size:11px;color:var(--faint);margin-top:12px;letter-spacing:.06em}
+  .bridge{display:inline-block;margin-top:14px;font-size:11px;color:var(--gold);text-decoration:none;border:1px solid #3a3018;border-radius:20px;padding:7px 16px;background:rgba(224,200,96,.05);letter-spacing:.06em;transition:.16s}
+  .bridge:hover{background:rgba(224,200,96,.12);border-color:var(--gold)}
+
+  .seal{margin:26px auto 0;max-width:720px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,#0a0818,#05060d);padding:18px 20px;box-shadow:0 0 70px rgba(138,122,176,.06)}
+  .seal h3,.block h3{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--eris2);margin:0 0 12px;border-bottom:1px solid #1c1636;padding-bottom:7px}
+  .checks{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .chk{font-size:12px;padding:7px 14px;border-radius:20px;border:1px solid var(--line);color:var(--dim);letter-spacing:.08em;transition:.3s}
+  .chk.ok{color:#05060d;background:var(--lit);border-color:var(--lit);font-weight:700}
+  .chk.bad{color:#fff;background:var(--red);border-color:var(--red);font-weight:700}
+  .sealnote{text-align:center;font-size:11px;color:var(--faint);margin-top:12px;line-height:1.7}
+  .sealnote b{color:var(--eris)}
+  .hash{color:var(--dim);word-break:break-all;font-size:10.5px}
+  .err{color:#f0b9a0;background:#160a08;border:1px dashed #e05a4a;padding:12px;font-size:12px;margin:14px auto 0;max-width:720px;border-radius:8px;display:none}
+
+  .recap{margin:26px auto 0;max-width:730px;font-size:12px;line-height:2;color:var(--dim);border-left:2px solid var(--eris2);padding:4px 0 4px 18px}
+  .recap b{color:var(--ink)} .recap .hub{color:var(--eris)} .recap .pl{color:var(--gold)}
+
+  .block{margin-top:38px}
+  .blockhead{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px;border-bottom:1px solid #1c1636;padding-bottom:8px;margin-bottom:16px}
+  .blockhead .bt{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--eris)}
+  .blockhead .bd{font-size:10.5px;color:var(--faint);letter-spacing:.1em}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+  a.card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:10px;background:linear-gradient(180deg,#0b0818,#07050f);padding:14px 15px;transition:transform .16s,box-shadow .16s,border-color .16s;position:relative;overflow:hidden}
+  a.card:hover{transform:translateY(-3px);border-color:var(--cc);box-shadow:0 8px 30px rgba(0,0,0,.5),0 0 24px var(--gl)}
+  a.card .cg{font-size:22px;line-height:1}
+  a.card .cn{font-size:16px;font-weight:700;letter-spacing:.08em;margin-top:8px}
+  a.card .ce{font-size:11px;font-style:italic;color:var(--dim);margin-top:2px;min-height:14px}
+  a.card .cm{font-size:10.5px;color:var(--faint);margin-top:9px;letter-spacing:.02em;line-height:1.6}
+  a.card .cm b{color:var(--eris)}
+  .tier{position:absolute;top:11px;right:12px;font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;padding:2px 7px;border-radius:10px;font-weight:700;color:#05060d;background:var(--lit)}
+  .tier.WEAVE{background:var(--gold)}
+  .amb{position:absolute;top:32px;right:12px;font-size:8px;letter-spacing:.1em;color:var(--amb);opacity:.9}
+  .badge{position:absolute;bottom:11px;right:12px;font-size:8px;letter-spacing:.12em;color:var(--eris);opacity:.9;border:1px solid #2a2244;border-radius:8px;padding:2px 6px;background:rgba(138,122,176,.08)}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+  @media(max-width:640px){.cols{grid-template-columns:1fr}}
+  .block .m{font-size:12px;line-height:1.75;color:var(--dim);margin:8px 0}
+  .block .m b{color:var(--ink)}
+  .pill{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin:0 4px 4px 0;letter-spacing:.08em}
+  .pill.y{color:#05060d;background:var(--lit)} .pill.n{color:#fff;background:var(--red)}
+  .docs{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .docs a{font-size:11px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;letter-spacing:.06em;transition:.16s}
+  .docs a:hover{color:var(--ink);border-color:var(--eris2)}
+  footer{margin-top:44px;border-top:1px solid #1c1636;padding-top:18px;text-align:center;font-size:10.5px;color:var(--faint);line-height:1.9;letter-spacing:.04em}
+  footer .fin{color:var(--dim)}
+</style></head>
+<body>
+<div class="topband"></div>
+<div class="wrap">
+  <div class="moniker"><span>⟦SERIES-II:MYTHOS:8AB003⟧</span><span>a sealed reference deck · 11 strands</span></div>
+
+  <header>
+    <div class="glyphline">⯰ · ⬡ · ❄ · ◑ · ⚳ · ⚸ · 🐦 · ☵ · ⚷</div>
+    <h1>SERIES&nbsp;II</h1>
+    <div class="sub">The Scattered Field</div>
+    <div class="spoken">hub <b>ERIS</b>, the breaker · axis <b>MYTHOS</b> · channel <b>ICE / albedo</b></div>
+    <div class="thesis">The dwarf-planet frontier — the demoted and the detached, all modern discoveries, named by IAU convention for creation &amp; underworld gods of the world's mythologies. Each strand carries a <b>measurement</b>; the ring answers not to the giver but to the <b>breaker</b>, and is stitched to Series I at Pluto.</div>
+    <div class="attr">David Lee Wise / ROOT0 / Bridge-Burners LLC, with AVAN</div>
+    <div><a class="bridge" href="https://davidwise01.github.io/series-1-celestial-heritage/">◈ ← stitched to Series I (Celestial Heritage) at Pluto</a></div>
+  </header>
+
+  <!-- LIVE RING-SEAL -->
+  <div class="seal">
+    <h3>the ring-seal · re-derived live, in this page</h3>
+    <div class="checks" id="checks">
+      <span class="chk" id="c-sha">sha-256 self-test</span>
+      <span class="chk" id="c-seals">strand seals</span>
+      <span class="chk" id="c-head">head → Eris</span>
+      <span class="chk" id="c-close">ring closes</span>
+    </div>
+    <div class="sealnote">
+      Each strand's seal = <i>sha256(its record)</i>; the chain <b>folds the genesis (Eris) through every seal</b>;
+      <i>ring_close = sha256(head&nbsp;|&nbsp;genesis)</i> closes the ring back to the breaker. This page fetches the shipped
+      <b>series2.dlw</b> and recomputes the whole ring with the browser's own SHA-256. The moniker number <b>8AB003</b> is
+      the ring_close prefix — the seal names itself.
+      <div style="margin-top:8px" class="hash" id="closehash"></div>
+    </div>
+  </div>
+  <div class="err" id="err"></div>
+
+  <!-- STRUCTURE RECAP -->
+  <div class="recap">
+    <span class="hub">⯰ ERIS</span> — <b>the hub: the breaker.</b> Series I answered to the giver (Ra); this field answers to the one whose finding un-made the ninth planet.<br>
+    <b>THE FIELD</b> — 9 bodies of the scattered disc &amp; Kuiper belt, each on a wild tilted orbit, each carrying its own measurement.<br>
+    <b>THE WEAVE</b> — 2 sub-threads: the <i>Lawlessness Women</i> (a matriline of discord) and the <i>Companions</i> (the moon-layer, measured).<br>
+    <b>THE CHANNEL</b> — ICE &amp; albedo, not metal: these worlds were unknown to every ancient culture, so the warp is what they are made of.<br>
+    <b>THE BRIDGE</b> — <span class="pl">Pluto</span>: the ninth planet of the first seed and the first citizen of this one. The two seeds are stitched at Pluto, by Eris's hand.
+  </div>
+
+  <!-- THE DECK -->
+  <div class="block">
+    <div class="blockhead"><span class="bt">The Field · the demoted &amp; the detached</span><span class="bd">9 bodies · each a measurement · LIT with AMBER where unsolved</span></div>
+    <div class="grid" id="g-field"></div>
+  </div>
+  <div class="block">
+    <div class="blockhead"><span class="bt">The Weave · the sub-threads</span><span class="bd">the loom reads the field's own women &amp; moons</span></div>
+    <div class="grid" id="g-weave"></div>
+  </div>
+
+  <!-- HONESTY -->
+  <div class="cols">
+    <div class="block" style="margin-top:0">
+      <h3>the correspondence filter (modern rule)</h3>
+      <div class="m">These bodies are <b>modern discoveries</b> — no ancient culture saw them, so Series I's "2+ ancient cultures" rule cannot hold them. In its place, the deck keeps the IAU's own deliberate convention:</div>
+      <div class="m"><span class="pill y">ADMIT</span> creation &amp; underworld gods of <b>world</b> mythologies — Inuit, Hawaiian, Rapa Nui, Tongva, Chinese, Greek, Etruscan.</div>
+      <div class="m"><span class="pill n">REJECT</span> tarot — still. The one Ixion card is an <b>admitted exception</b>: its <i>wheel</i> is ancient &amp; cross-cultural (LIT), only the tarot rendering is modern (AMBER).</div>
+    </div>
+    <div class="block" style="margin-top:0">
+      <h3>two-layer honesty</h3>
+      <div class="m"><b style="color:var(--lit)">REAL</b> — the measured orbits, resonances, albedos, the collision family, the impossible ring, the anti-phase lock: each strand's headline is a number, verified.</div>
+      <div class="m"><b style="color:var(--amb)">FIGURE</b> — the animations are <b>pedagogy</b>, never a gauge. And the honest AMBER is printed on the cards: <i>who</i> detached Sedna, <i>why</i> Quaoar's ring survives, Haumea's exact mechanism — all kept open, not smoothed.</div>
+      <div class="m" style="color:var(--blue)"><b>Downstream of az1</b> for any orbital-physics claim. Nothing was smoothed to make the ring close; the ring closes because the work was honest.</div>
+    </div>
+  </div>
+
+  <!-- DOCS -->
+  <div class="block">
+    <h3>the record</h3>
+    <div class="docs">
+      <a href="series2_seal.html">▣ live self-verifying seal (tamper test)</a>
+      <a href="series2.dlw">⟠ series2.dlw · the ring record (JSON)</a>
+      <a href="SERIES2_ASSAY.txt">⚖ assay &amp; orrery-check</a>
+      <a href="https://davidwise01.github.io/series-1-celestial-heritage/">◈ Series I · Celestial Heritage</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="fin">seal = sha256(record) · chain folds genesis(Eris) through each seal · ring_close = sha256(head | genesis) · recomputable</div>
+    <div class="hash" style="margin:6px auto;max-width:660px">ring_close · 8ab00317baaa72af18d954fb0b4538b3996762f959dbcf47324dcacbcda14b14</div>
+    <div>Heritage/source text <b>CC-BY-ND-4.0</b>. Myth &amp; pop-culture threads are <b>discussed, not reproduced</b> — © respective holders (Xena / Renaissance Pictures, et al.).</div>
+    <div style="margin-top:8px">David Lee Wise / ROOT0 / Bridge-Burners LLC, with AVAN · Series II, 2026 · ⟦SERIES-II:MYTHOS:8AB003⟧</div>
+  </footer>
+</div>
+
+<script>
+"use strict";
+(function(){
+  var errEl=document.getElementById("err");
+  function fail(msg){errEl.style.display="block";errEl.textContent="⚠ "+msg;}
+
+  var DECK=[
+    // the field (9 bodies)
+    {g:"⯰",n:"ERIS",e:"the breaker",role:"hub · Greek discord",metal:"e=0.44 · i=44° · outside the envelope",tier:"LIT",col:"#d8d0e8",f:"series2_eris.html",badge:"◉ HUB"},
+    {g:"⬡",n:"HAUMEA",e:"the collision-mother",role:"Hawaiian childbirth",metal:"spin 3.92hr · family Δv 0.19× vesc",tier:"LIT",amb:"mechanism",col:"#bfe6f2",f:"series2_haumea.html"},
+    {g:"❄",n:"SEDNA",e:"the cast-out",role:"Inuit sea-goddess",metal:"perihelion 76 AU = 2× the scatter-wall",tier:"LIT",amb:"perturber",col:"#c86848",f:"series2_sedna.html"},
+    {g:"◑",n:"ORCUS",e:"the anti-Pluto",role:"Etruscan/Roman death",metal:"2:3 lock · opposite phase to Pluto",tier:"LIT",col:"#b8c4d6",f:"series2_orcus.html"},
+    {g:"⚳",n:"CERES",e:"the first demotion",role:"Roman harvest",metal:"round ✓ cleared ✗ · 1801→dwarf 2006",tier:"LIT",amb:"ocean",col:"#d8b860",f:"series2_ceres.html"},
+    {g:"⚸",n:"QUAOAR",e:"the impossible ring",role:"Tongva creator",metal:"ring 4100 km = 2.3× the Roche limit",tier:"LIT",amb:"why",col:"#c8dce8",f:"series2_quaoar.html"},
+    {g:"🐦",n:"MAKEMAKE",e:"the creator",role:"Rapa Nui birdman",metal:"albedo 0.82 · dark moon 0.04",tier:"LIT",amb:"moon size",col:"#e0dcc8",f:"series2_makemake.html"},
+    {g:"☵",n:"GONGGONG",e:"the chaos-flood",role:"Chinese water-god",metal:"spin 22hr = 2.8× slow · Xiangliu from the brake",tier:"LIT",amb:"cause",col:"#c0403a",f:"series2_gonggong.html"},
+    {g:"⚷",n:"IXION",e:"the oath-breaker",role:"Greek kin-slayer",metal:"plutino 2:3 · the eternal wheel",tier:"LIT",amb:"tarot",col:"#e0925a",f:"series2_ixion.html"},
+    // the weave (2 sub-threads)
+    {g:"♀",n:"LAWLESSNESS WOMEN",e:"the matriline",role:"sub-thread · discord's daughters",metal:"12 women · 12 threads · 0 orphans",tier:"WEAVE",amb:"lawless-nod",col:"#c8a850",f:"series2_lawlessness_women.html"},
+    {g:"☾",n:"THE COMPANIONS",e:"the moon-layer",role:"sub-thread · measured",metal:"size-ratio × albedo · the ferrymen at 0.51",tier:"WEAVE",amb:"ice-albedo",col:"#b09a70",f:"series2_companions.html"}
+  ];
+  function hx(c){var r=parseInt(c.slice(1,3),16),g=parseInt(c.slice(3,5),16),b=parseInt(c.slice(5,7),16);return "rgba("+r+","+g+","+b+",.28)";}
+  function card(d){
+    var badge=d.badge?'<div class="badge">'+d.badge+'</div>':'';
+    var amb=d.amb?'<div class="amb">AMBER: '+d.amb+'</div>':'';
+    return '<a class="card" href="'+d.f+'" style="--cc:'+d.col+';--gl:'+hx(d.col)+'">'+
+      '<div class="tier '+(d.tier==="WEAVE"?"WEAVE":"")+'">'+(d.tier==="WEAVE"?"WEAVE":"LIT")+'</div>'+amb+badge+
+      '<div class="cg" style="color:'+d.col+'">'+d.g+'</div>'+
+      '<div class="cn" style="color:'+d.col+'">'+d.n+'</div>'+
+      '<div class="ce">'+d.e+'</div>'+
+      '<div class="cm"><b>'+d.role+'</b><br>'+d.metal+'</div></a>';
+  }
+  function fill(id,arr){document.getElementById(id).innerHTML=arr.map(card).join("");}
+  fill("g-field",DECK.filter(function(d){return d.tier==="LIT";}));
+  fill("g-weave",DECK.filter(function(d){return d.tier==="WEAVE";}));
+
+  // ---- live ring-seal verification (Series II scheme, the shipped .dlw) ----
+  function set(id,ok,label){var el=document.getElementById(id);el.className="chk "+(ok?"ok":"bad");el.textContent=(ok?"✓ ":"✗ ")+label;}
+  function bad(id,label){var el=document.getElementById(id);el.className="chk bad";el.textContent="✗ "+label;}
+  var subtle=(window.crypto&&window.crypto.subtle)?window.crypto.subtle:null;
+  function sha(str){
+    return subtle.digest("SHA-256",new TextEncoder().encode(str)).then(function(h){
+      return Array.prototype.map.call(new Uint8Array(h),function(x){return("0"+x.toString(16)).slice(-2);}).join("");
+    });
+  }
+  if(!subtle){
+    ["c-sha","c-seals","c-head","c-close"].forEach(function(id){bad(id,"needs https/localhost");});
+    fail("SHA-256 needs a secure context — open over http (GitHub Pages / localhost), not file://. The seal still verifies via series2_seal.html (pure-JS, zero-network).");
+    return;
+  }
+  sha("abc").then(function(h){
+    set("c-sha",h==="ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad","sha-256");
+    return fetch("series2.dlw").then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();});
+  }).then(function(d){
+    if(!d)return;
+    // 1) recompute each strand seal from its record; 2) fold the chain from genesis
+    var chain=Promise.resolve(), sealsOk=true, acc=d.genesis;
+    d.strands.forEach(function(st){
+      chain=chain.then(function(){
+        return sha(st.record).then(function(seal){
+          if(seal!==st.seal)sealsOk=false;
+          return sha(acc+"|"+seal).then(function(x){acc=x;});
+        });
+      });
+    });
+    return chain.then(function(){
+      set("c-seals",sealsOk,"seals "+d.strands.length+"/"+d.strands.length);
+      var headOk=(acc===d.head);
+      set("c-head",headOk,"head → Eris");
+      return sha(acc+"|"+d.genesis).then(function(close){
+        var closeOk=(close===d.ring_close);
+        set("c-close",closeOk,"ring closes");
+        document.getElementById("closehash").textContent="ring_close · "+close.slice(0,32)+"… "+(closeOk?"= sealed value ✓":"≠ MISMATCH");
+        if(!(sealsOk&&headOk&&closeOk))fail("the ring did NOT verify — the shipped series2.dlw may be altered. Do not trust this copy; re-check against the record.");
+      });
+    });
+  }).catch(function(e){
+    ["c-seals","c-head","c-close"].forEach(function(id){bad(id,"fetch failed");});
+    fail("could not load series2.dlw to self-verify ("+e.message+"). Over http this should succeed; via file:// the browser blocks it. series2_seal.html verifies the ring offline.");
+  });
+})();
+</script>
+</body></html>
