@@ -31,6 +31,13 @@ Self-contained, offline, fail-loud HTML. Nine bodies + two woven sub-threads.
 | `series2_lawlessness_women.html`| THE LAWLESSNESS WOMEN (sub-thread)| 12 women · 12 threads · 0 orphans · Xena-origin · cross-seed Pluto |
 | `series2_companions.html`       | THE COMPANIONS (sub-thread)       | size-ratio × albedo · the ferrymen of the dead at 0.51 |
 
+**The Engine (capstone — outside the ring).** Two ICARIUM instruments distill the whole field
+to its gears: `series2_icarium.html` (the sleeper orrery — six trope-gears, kept *dormant*
+because the hub is Eris the unmaker: *what wakes, unmakes*) and `series2_third_force.html` (the
+make / harmony / unmake **ternary** that completes it — harmony = preservation = resonance =
+Vishnu's sleep). They are the bridge forward to **Series III · NEMESIS** — a *star*, not a
+planet: the sleeper's waking. Not part of the sealed 11-strand ring.
+
 **The seal:** `series2.dlw` (the ring record) · `series2_seal.html` (live, tamper-evident,
 zero-network self-verifier) · `SERIES2_ASSAY.txt`.
 

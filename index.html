@@ -51,6 +51,7 @@
   a.card .cm b{color:var(--eris)}
   .tier{position:absolute;top:11px;right:12px;font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;padding:2px 7px;border-radius:10px;font-weight:700;color:#05060d;background:var(--lit)}
   .tier.WEAVE{background:var(--gold)}
+  .tier.ENGINE{background:var(--eris2);color:#fff}
   .amb{position:absolute;top:32px;right:12px;font-size:8px;letter-spacing:.1em;color:var(--amb);opacity:.9}
   .badge{position:absolute;bottom:11px;right:12px;font-size:8px;letter-spacing:.12em;color:var(--eris);opacity:.9;border:1px solid #2a2244;border-radius:8px;padding:2px 6px;background:rgba(138,122,176,.08)}
 
@@ -69,7 +70,7 @@
 <body>
 <div class="topband"></div>
 <div class="wrap">
-  <div class="moniker"><span>⟦SERIES-II:MYTHOS:8AB003⟧</span><span>a sealed reference deck · 11 strands</span></div>
+  <div class="moniker"><span>⟦SERIES-II:MYTHOS:8AB003⟧</span><span>13 instruments · 11 sealed into the ring</span></div>
 
   <header>
     <div class="glyphline">⯰ · ⬡ · ❄ · ◑ · ⚳ · ⚸ · 🐦 · ☵ · ⚷</div>
@@ -105,6 +106,7 @@
     <span class="hub">⯰ ERIS</span> — <b>the hub: the breaker.</b> Series I answered to the giver (Ra); this field answers to the one whose finding un-made the ninth planet.<br>
     <b>THE FIELD</b> — 9 bodies of the scattered disc &amp; Kuiper belt, each on a wild tilted orbit, each carrying its own measurement.<br>
     <b>THE WEAVE</b> — 2 sub-threads: the <i>Lawlessness Women</i> (a matriline of discord) and the <i>Companions</i> (the moon-layer, measured).<br>
+    <b>THE ENGINE</b> — the whole field distilled to six trope-gears, kept <i>asleep</i> because its hub is the unmaker; its waking is <b>Series III · Nemesis</b>, a star.<br>
     <b>THE CHANNEL</b> — ICE &amp; albedo, not metal: these worlds were unknown to every ancient culture, so the warp is what they are made of.<br>
     <b>THE BRIDGE</b> — <span class="pl">Pluto</span>: the ninth planet of the first seed and the first citizen of this one. The two seeds are stitched at Pluto, by Eris's hand.
   </div>
@@ -117,6 +119,13 @@
   <div class="block">
     <div class="blockhead"><span class="bt">The Weave · the sub-threads</span><span class="bd">the loom reads the field's own women &amp; moons</span></div>
     <div class="grid" id="g-weave"></div>
+  </div>
+  <div class="block">
+    <div class="blockhead"><span class="bt">The Engine · the field distilled, kept asleep</span><span class="bd">capstone · outside the ring · the bridge forward to Series III</span></div>
+    <div class="grid" id="g-engine"></div>
+    <div style="margin-top:16px;text-align:center">
+      <span style="display:inline-block;font-size:11px;color:var(--eris2);border:1px dashed #2a2244;border-radius:20px;padding:8px 18px;background:rgba(138,122,176,.06);letter-spacing:.05em">◈ the sleeper's waking → <b style="color:var(--eris)">SERIES III · NEMESIS</b> — a star, not a planet · <i>coming</i></span>
+    </div>
   </div>
 
   <!-- HONESTY -->
@@ -150,7 +159,7 @@
   <footer>
     <div class="fin">seal = sha256(record) · chain folds genesis(Eris) through each seal · ring_close = sha256(head | genesis) · recomputable</div>
     <div class="hash" style="margin:6px auto;max-width:660px">ring_close · 8ab00317baaa72af18d954fb0b4538b3996762f959dbcf47324dcacbcda14b14</div>
-    <div>Heritage/source text <b>CC-BY-ND-4.0</b>. Myth &amp; pop-culture threads are <b>discussed, not reproduced</b> — © respective holders (Xena / Renaissance Pictures, et al.).</div>
+    <div>Heritage/source text <b>CC-BY-ND-4.0</b>. Myth &amp; fiction threads are <b>discussed, not reproduced</b> — © respective holders (Icarium / Steven Erikson · Malazan; Xena / Renaissance Pictures; et al.).</div>
     <div style="margin-top:8px">David Lee Wise / ROOT0 / Bridge-Burners LLC, with AVAN · Series II, 2026 · ⟦SERIES-II:MYTHOS:8AB003⟧</div>
   </footer>
 </div>
@@ -174,14 +183,17 @@
     {g:"⚷",n:"IXION",e:"the oath-breaker",role:"Greek kin-slayer",metal:"plutino 2:3 · the eternal wheel",tier:"LIT",amb:"tarot",col:"#e0925a",f:"series2_ixion.html"},
     // the weave (2 sub-threads)
     {g:"♀",n:"LAWLESSNESS WOMEN",e:"the matriline",role:"sub-thread · discord's daughters",metal:"12 women · 12 threads · 0 orphans",tier:"WEAVE",amb:"lawless-nod",col:"#c8a850",f:"series2_lawlessness_women.html"},
-    {g:"☾",n:"THE COMPANIONS",e:"the moon-layer",role:"sub-thread · measured",metal:"size-ratio × albedo · the ferrymen at 0.51",tier:"WEAVE",amb:"ice-albedo",col:"#b09a70",f:"series2_companions.html"}
+    {g:"☾",n:"THE COMPANIONS",e:"the moon-layer",role:"sub-thread · measured",metal:"size-ratio × albedo · the ferrymen at 0.51",tier:"WEAVE",amb:"ice-albedo",col:"#b09a70",f:"series2_companions.html"},
+    // the engine — capstone, OUTSIDE the ring; the bridge forward to Series III
+    {g:"⚙",n:"ICARIUM",e:"the sleeper orrery",role:"capstone · the trope distillation",metal:"6 gears · dormant by default · what wakes, unmakes",tier:"ENGINE",amb:"scores + metaphor",col:"#c8b8e0",f:"series2_icarium.html"},
+    {g:"△",n:"THE THIRD FORCE",e:"make · harmony · unmake",role:"capstone · the ternary completion",metal:"harmony = preservation = resonance = Vishnu's sleep",tier:"ENGINE",amb:"ternary scores",col:"#c8a850",f:"series2_third_force.html"}
   ];
   function hx(c){var r=parseInt(c.slice(1,3),16),g=parseInt(c.slice(3,5),16),b=parseInt(c.slice(5,7),16);return "rgba("+r+","+g+","+b+",.28)";}
   function card(d){
     var badge=d.badge?'<div class="badge">'+d.badge+'</div>':'';
     var amb=d.amb?'<div class="amb">AMBER: '+d.amb+'</div>':'';
     return '<a class="card" href="'+d.f+'" style="--cc:'+d.col+';--gl:'+hx(d.col)+'">'+
-      '<div class="tier '+(d.tier==="WEAVE"?"WEAVE":"")+'">'+(d.tier==="WEAVE"?"WEAVE":"LIT")+'</div>'+amb+badge+
+      '<div class="tier '+d.tier+'">'+d.tier+'</div>'+amb+badge+
       '<div class="cg" style="color:'+d.col+'">'+d.g+'</div>'+
       '<div class="cn" style="color:'+d.col+'">'+d.n+'</div>'+
       '<div class="ce">'+d.e+'</div>'+
@@ -190,6 +202,7 @@
   function fill(id,arr){document.getElementById(id).innerHTML=arr.map(card).join("");}
   fill("g-field",DECK.filter(function(d){return d.tier==="LIT";}));
   fill("g-weave",DECK.filter(function(d){return d.tier==="WEAVE";}));
+  fill("g-engine",DECK.filter(function(d){return d.tier==="ENGINE";}));
 
   // ---- live ring-seal verification (Series II scheme, the shipped .dlw) ----
   function set(id,ok,label){var el=document.getElementById(id);el.className="chk "+(ok?"ok":"bad");el.textContent=(ok?"✓ ":"✗ ")+label;}
