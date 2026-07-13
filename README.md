@@ -5,7 +5,7 @@ David Lee Wise / ROOT0 / Bridge-Burners LLC, with AVAN · 2026
 
 A sourced **reference deck** of the dwarf-planet frontier — the demoted and the detached,
 all modern discoveries, named by IAU convention for **creation & underworld gods of the
-world's mythologies** (Inuit, Hawaiian, Rapa Nui, Tongva, Chinese, Greek, Etruscan). Each
+world's mythologies** (Inuit, Hawaiian, Rapa Nui, Tongva, Chinese, Greek, Etruscan, Roman). Each
 strand carries a **measurement**. Series I answered to the giver (Ra); this second seed
 answers to the **breaker**, and is stitched to Series I at **Pluto**, by Eris's hand.
 
@@ -73,7 +73,10 @@ console.log("seals+chain ok:",ok,"| head ok:",acc===d.head,"| ring_close ok:",rc
   cultures" rule of Series I cannot hold them; the deck keeps the IAU's own convention —
   creation & underworld gods of world mythologies. **Tarot is still rejected.** The one Ixion
   card is an *admitted exception*: its wheel is ancient & cross-cultural (LIT), only the tarot
-  rendering is modern (AMBER).
+  rendering is modern (AMBER). **CERES is a second honest misfit** — Roman *harvest*, neither
+  creation nor underworld, and named in 1801 (before the modern KBO convention) — admitted on
+  its demotion history (planet → asteroid → dwarf, the pattern Pluto later shared), and flagged
+  as such, not smuggled.
 - **Two-layer.** REAL = the measured orbits, resonances, albedos, the collision family, the
   impossible ring, the anti-phase lock. FIGURE = the animations (pedagogy, never a gauge).
   The AMBER is printed on the cards: *who* detached Sedna, *why* Quaoar's ring survives,
